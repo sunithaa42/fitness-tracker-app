@@ -1,0 +1,12 @@
+com\example\fitnesstracker\HelloApplication.class
+com\example\fitnesstracker\ui\BodyMeasurementForm.class
+com\example\fitnesstracker\model\User.class
+com\example\fitnesstracker\model\Workout.class
+com\example\fitnesstracker\ui\ProgressGraph.class
+com\example\fitnesstracker\util\HibernateUtil.class
+module-info.class
+com\example\fitnesstracker\HelloController.class
+com\example\fitnesstracker\model\BodyMeasurement.class
+com\example\fitnesstracker\service\BodyMeasurementService.class
+com\example\fitnesstracker\service\WorkoutService.class
+com\example\fitnesstracker\ui\WorkoutForm.class
